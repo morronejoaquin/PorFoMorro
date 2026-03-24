@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Joaquín Morrone — Full Stack Developer</title>
+  <meta name="description" content="Desarrollador Full Stack · Spring Boot · Angular · Mar del Plata"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Barlow:ital,wght@0,300;0,400;0,600;1,300&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- AMBIENT BACKGROUND -->
+  <div class="bg-wrap" aria-hidden="true">
+    <div class="bg-ocean"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-vignette"></div>
+  </div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#inicio" class="nav-logo">
+      <span class="logo-bracket">[</span>JM<span class="logo-bracket">]</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">sobre mí</a></li>
+      <li><a href="#stack">stack</a></li>
+      <li><a href="#proyectos">proyectos</a></li>
+      <li><a href="#servicios">servicios</a></li>
+      <li><a href="#contacto" class="nav-cta">contacto</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#sobre-mi"  class="mm-link">sobre mí</a></li>
+      <li><a href="#stack"     class="mm-link">stack</a></li>
+      <li><a href="#proyectos" class="mm-link">proyectos</a></li>
+      <li><a href="#servicios" class="mm-link">servicios</a></li>
+      <li><a href="#contacto"  class="mm-link">contacto</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span>Mar del Plata · Argentina</span>
+          <span class="eyebrow-sep">|</span>
+          <span class="eyebrow-status">disponible</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="hero-first">Joaquín</span>
+          <span class="hero-last">Morrone</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-line"></span>
+          <span class="role-text">Full Stack Developer</span>
+          <span class="role-line"></span>
+        </div>
+        <p class="hero-desc">
+          Técnico universitario en Programación (UTN). Construyo aplicaciones web completas — desde la base de datos hasta la interfaz — con Spring Boot, Angular y arquitecturas limpias.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+          <a href="#contacto"  class="btn btn-outline">Trabajemos juntos</a>
+        </div>
+        <!-- mini tech strip -->
+        <div class="hero-tech-strip">
+          <!-- Spring Boot -->
+          <div class="mini-tech" title="Spring Boot">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.205 16.392c-2.469 3.289-7.741 2.179-11.122 2.338 0 0-.599.034-1.201.133 0 0 .228-.097.519-.198 2.374-.821 3.497-.986 4.926-1.725 2.76-1.411 5.502-4.478 6.073-7.686-1.052 3.091-4.237 5.748-7.143 6.828-1.987.745-5.568 1.469-5.568 1.469a5.493 5.493 0 0 1-.555-.29C4.113 16.34 3.988 14.865 4 12.5c.012-2.358.929-5.041 3.001-6.896C9.005 3.831 12.103 3.115 14.79 3c3.355-.141 6.325 1.028 7.437 3.868.016.043.031.086.046.129-.029.034-.059.066-.087.101-.004-.012-.008-.023-.013-.035C20.838 4.1 17.797 3.204 14.79 3.338c-2.698.124-5.598.931-7.507 2.71C5.46 7.789 4.5 10.268 4.491 12.474c0 .23.013.454.03.676.11 1.45.673 2.773 1.844 3.419.109.059.219.113.33.161.064-.025.127-.051.192-.075 2.364-.852 6.137-2.101 8.073-1.516z"/></svg>
+          </div>
+          <!-- Angular -->
+          <div class="mini-tech" title="Angular">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9.931 12.645h4.138l-2.07-4.908m0-7.737L.68 3.982l1.726 14.771L12 24l9.586-5.242L23.32 3.984 11.999.001zm7.064 18.31h-2.638l-1.422-3.503H8.996l-1.422 3.504h-2.64L12 2.65z"/></svg>
+          </div>
+          <!-- Java -->
+          <div class="mini-tech" title="Java">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg>
+          </div>
+          <!-- MySQL -->
+          <div class="mini-tech" title="MySQL">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.19.238.275l.179.197.017-.014v-.014c.096-.1.17-.198.17-.333-.046-.06-.065-.104-.144-.157m3.866 6.467c-.275 0-.502.159-.502.461 0 .275.197.417.44.417.238 0 .494-.151.494-.413 0-.292-.223-.465-.432-.465m-10.35-6.934a6.002 6.002 0 0 0-.57.024c.008.09.015.181.03.271l-.013.017c.085.006.17.009.254.009.108 0 .215-.003.32-.01a4.258 4.258 0 0 1-.021-.311m3.57.044c-.035 0-.07.002-.106.005.01.1.02.195.044.29.11.007.22.009.33.009.074 0 .148-.002.221-.006a3.54 3.54 0 0 1-.023-.284c-.155-.01-.31-.014-.466-.014M16.96 5.5c-.07 0-.143.005-.214.014a3.34 3.34 0 0 1-.022.29c.06.007.12.01.18.01.06 0 .12-.003.178-.01.003-.095.006-.19.009-.285-.044-.015-.088-.019-.131-.019m-4.677 10.065c-.198 0-.394.014-.59.03-.017.03-.034.061-.05.09l.06-.01c.185-.022.37-.033.554-.033.017 0 .033 0 .05.001a2.37 2.37 0 0 0-.024-.078m2.097-.033c-.147 0-.294.01-.44.028.05.03.102.057.153.086.14-.021.282-.032.424-.032h.019a2.04 2.04 0 0 0-.156-.082M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m-.072 3.646a19.274 19.274 0 0 1 3.05.24c.38.102.727.241 1.025.435.373.24.635.552.723.936.08.35.029.74-.139 1.072-.216.42-.588.725-1.003.958a6.19 6.19 0 0 1-1.43.463 8.37 8.37 0 0 1-1.609.11c-.443 0-.888-.027-1.33-.068a6.56 6.56 0 0 1-1.23-.268 3.668 3.668 0 0 1-.956-.456c-.267-.193-.47-.42-.57-.69-.104-.28-.084-.593.048-.862.148-.302.404-.556.715-.753a4.2 4.2 0 0 1 1.024-.446 8.065 8.065 0 0 1 1.682-.271c.001 0 0 0 0 0m5.516 2.61c.24.037.454.132.597.284.119.128.179.296.168.468-.013.205-.12.39-.277.527a1.235 1.235 0 0 1-.666.251c-.038.003-.076.004-.114.004-.296 0-.58-.091-.793-.27a.807.807 0 0 1-.274-.572c-.004-.157.044-.313.136-.444.132-.187.35-.31.597-.35a1.55 1.55 0 0 1 .626.102m-11.7-.11c.227 0 .446.057.617.175.172.117.278.289.296.482.02.217-.068.43-.232.583a1.113 1.113 0 0 1-.686.224c-.027 0-.054-.001-.082-.003a1.082 1.082 0 0 1-.73-.316.841.841 0 0 1-.21-.586c.013-.2.114-.385.277-.516.178-.14.403-.21.64-.21a1.553 1.553 0 0 1 .11.003v.164m3.228 4.765c.186 0 .363.017.527.05.418.084.718.27.854.525.09.169.106.367.047.556-.076.244-.266.46-.524.628-.434.284-1.032.428-1.657.407a3.35 3.35 0 0 1-.815-.11c-.423-.116-.717-.322-.838-.582-.075-.162-.076-.346-.004-.51.095-.218.303-.41.588-.554.334-.169.738-.26 1.156-.294a3.71 3.71 0 0 1 .666-.116m6.624-.36a1.9 1.9 0 0 1 1.246.44c.3.267.467.625.467 1.01 0 .298-.097.583-.275.822-.218.294-.54.508-.905.614a2.63 2.63 0 0 1-.714.09c-.358 0-.7-.07-.993-.21-.404-.194-.672-.498-.757-.857a1.08 1.08 0 0 1 .05-.622c.14-.378.47-.697.916-.9a2.64 2.64 0 0 1 .965-.187m-8.697 3.578c.247 0 .492.022.735.065.517.092.981.3 1.33.596.338.286.53.637.543 1.005.013.352-.156.692-.474.97-.33.284-.787.464-1.302.518a3.765 3.765 0 0 1-.407.022c-.494 0-.979-.1-1.369-.29-.416-.2-.694-.494-.784-.842a1.113 1.113 0 0 1 .01-.529c.107-.403.432-.754.897-1.006.427-.235.937-.36 1.459-.396a4.33 4.33 0 0 1 .362-.013m6.71-.048c.48 0 .922.114 1.245.33.284.188.453.45.478.735.029.326-.124.648-.416.907-.302.266-.73.44-1.208.49a2.98 2.98 0 0 1-.3.015c-.44 0-.862-.1-1.183-.29-.306-.18-.486-.43-.51-.703-.028-.32.126-.636.414-.888.312-.272.762-.45 1.265-.509a3.22 3.22 0 0 1 .215-.087m-3.355 3.186c.403 0 .8.046 1.178.137.499.12.937.33 1.261.607.308.262.487.576.512.898.029.37-.158.725-.516 1.012-.363.289-.878.49-1.464.566a5.036 5.036 0 0 1-.644.04c-.515 0-1.022-.085-1.459-.247-.518-.194-.875-.486-.996-.826a.987.987 0 0 1-.02-.505c.085-.392.388-.752.845-1.034.44-.272.998-.44 1.614-.509.229-.025.46-.035.69-.139"/></svg>
+          </div>
+          <!-- Docker -->
+          <div class="mini-tech" title="Docker">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.119a.185.185 0 0 0-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 0 0 .186-.186V3.574a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 0 0 .186-.186V6.29a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.887c0 .102.082.186.185.186m-2.93 0h2.12a.186.186 0 0 0 .184-.186V6.29a.185.185 0 0 0-.185-.185H8.1a.185.185 0 0 0-.185.185v1.887c0 .102.083.186.185.186m-2.964 0h2.119a.186.186 0 0 0 .185-.186V6.29a.185.185 0 0 0-.185-.185H5.136a.186.186 0 0 0-.186.185v1.887c0 .102.084.186.186.186m5.893 2.715h2.118a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 0 0 .185-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.186.186 0 0 0-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 0 0-.75.748 11.376 11.376 0 0 0 .692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 0 0 3.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></svg>
+          </div>
+          <!-- GitHub -->
+          <div class="mini-tech" title="GitHub">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </div>
+          <!-- LinkedIn -->
+          <div class="mini-tech" title="LinkedIn">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <!-- Instagram -->
+          <div class="mini-tech" title="Instagram">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- TERMINAL -->
+      <div class="hero-terminal">
+        <div class="term-bar">
+          <span class="tb tb-r"></span><span class="tb tb-y"></span><span class="tb tb-g"></span>
+          <span class="term-title">~/jmorrone — zsh</span>
+        </div>
+        <div class="term-body">
+          <p class="term-line"><span class="t-prompt">jmorrone@mdq ~</span> <span class="t-symbol">$</span> <span id="t-cmd"></span></p>
+          <div class="term-out" id="t-out"></div>
+          <p class="term-cursor-line" id="t-cur" style="display:none"><span class="t-prompt">jmorrone@mdq ~</span> <span class="t-symbol">$</span> <span class="blink">▋</span></p>
+        </div>
+      </div>
+
+    </div>
+    <a href="#sobre-mi" class="hero-scroll">
+      <span class="scroll-label">scroll</span>
+      <span class="scroll-icon">↓</span>
+    </a>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="section">
+    <div class="container">
+      <p class="eyebrow">01 — sobre mí</p>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Hola, soy <em>Joaquín</em></h2>
+          <p class="body-p">Soy de Mar del Plata. Me recibí de la Tecnicatura Universitaria en Programación en la UTN. Construyo aplicaciones web completas con un stack moderno — desde la base de datos hasta la interfaz.</p>
+          <p class="body-p">Me apasionan los videojuegos, la arquitectura de software limpia y las integraciones reales. Cuando algo no funciona, no paro hasta entender por qué.</p>
+          <p class="body-p">Busco proyectos donde aplicar integraciones con Mercado Pago, Gmail API y Docker — y seguir creciendo como desarrollador.</p>
+          <div class="chip-row">
+            <span class="chip">Mar del Plata</span>
+            <span class="chip">UTN graduado</span>
+            <span class="chip">Inglés B1</span>
+            <span class="chip">Gamer</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-info-card">
+            <div class="aic-row"><span class="aic-k">email</span><span class="aic-v">morronejoaquinargentina@gmail.com</span></div>
+            <div class="aic-row"><span class="aic-k">github</span>
+              <a href="https://github.com/morronejoaquin" target="_blank" class="aic-link">
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                morronejoaquin
+              </a>
+            </div>
+            <div class="aic-row"><span class="aic-k">linkedin</span>
+              <a href="https://www.linkedin.com/in/joaquin-ulises-morrone/" target="_blank" class="aic-link">
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                Joaquin Ulises Morrone
+              </a>
+            </div>
+            <div class="aic-row"><span class="aic-k">instagram</span>
+              <a href="https://www.instagram.com/joaquinmorrone_/" target="_blank" class="aic-link">
+                <svg viewBox="0 0 24 24" width="14" height="14"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                @joaquinmorrone_
+              </a>
+            </div>
+            <div class="aic-row"><span class="aic-k">ubicación</span><span class="aic-v">Mar del Plata 🌊</span></div>
+            <div class="aic-row"><span class="aic-k">disponible</span><span class="aic-v aic-green">tiempo completo ✓</span></div>
+          </div>
+          <div class="stats-row">
+            <div class="stat-item"><span class="sn">3+</span><span class="sl">proyectos</span></div>
+            <div class="stat-item"><span class="sn">∞</span><span class="sl">curiosidad</span></div>
+            <div class="stat-item"><span class="sn">B1</span><span class="sl">inglés</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" class="section section-dark">
+    <div class="container">
+      <p class="eyebrow">02 — stack tecnológico</p>
+      <h2 class="section-title">Mis <em>tecnologías</em></h2>
+      <div class="stack-grid">
+
+        <div class="stack-group">
+          <div class="sg-title">Backend</div>
+          <div class="tech-cards">
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M20.205 16.392c-2.469 3.289-7.741 2.179-11.122 2.338 0 0-.599.034-1.201.133 0 0 .228-.097.519-.198 2.374-.821 3.497-.986 4.926-1.725 2.76-1.411 5.502-4.478 6.073-7.686-1.052 3.091-4.237 5.748-7.143 6.828-1.987.745-5.568 1.469-5.568 1.469a5.493 5.493 0 0 1-.555-.29C4.113 16.34 3.988 14.865 4 12.5c.012-2.358.929-5.041 3.001-6.896C9.005 3.831 12.103 3.115 14.79 3c3.355-.141 6.325 1.028 7.437 3.868.016.043.031.086.046.129-.029.034-.059.066-.087.101-.004-.012-.008-.023-.013-.035C20.838 4.1 17.797 3.204 14.79 3.338c-2.698.124-5.598.931-7.507 2.71C5.46 7.789 4.5 10.268 4.491 12.474c0 .23.013.454.03.676.11 1.45.673 2.773 1.844 3.419.109.059.219.113.33.161.064-.025.127-.051.192-.075 2.364-.852 6.137-2.101 8.073-1.516z"/></svg>
+              </div>
+              <span class="tc-name">Spring Boot</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639"/></svg>
+              </div>
+              <span class="tc-name">Java</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">JPA</div>
+              <span class="tc-name">Hibernate / JPA</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">SEC</div>
+              <span class="tc-name">Spring Security</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">MVC</div>
+              <span class="tc-name">Spring MVC</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">C</div>
+              <span class="tc-name">C</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <div class="sg-title">Frontend</div>
+          <div class="tech-cards">
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M9.931 12.645h4.138l-2.07-4.908m0-7.737L.68 3.982l1.726 14.771L12 24l9.586-5.242L23.32 3.984 11.999.001zm7.064 18.31h-2.638l-1.422-3.503H8.996l-1.422 3.504h-2.64L12 2.65z"/></svg>
+              </div>
+              <span class="tc-name">Angular</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>
+              </div>
+              <span class="tc-name">TypeScript</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-html">
+                <svg viewBox="0 0 24 24"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>
+              </div>
+              <span class="tc-name">HTML / CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <div class="sg-title">Bases de datos</div>
+          <div class="tech-cards">
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.19.238.275l.179.197.017-.014v-.014c.096-.1.17-.198.17-.333-.046-.06-.065-.104-.144-.157m3.866 6.467c-.275 0-.502.159-.502.461 0 .275.197.417.44.417.238 0 .494-.151.494-.413 0-.292-.223-.465-.432-.465m-10.35-6.934a6.002 6.002 0 0 0-.57.024c.008.09.015.181.03.271l-.013.017c.085.006.17.009.254.009.108 0 .215-.003.32-.01a4.258 4.258 0 0 1-.021-.311m3.57.044c-.035 0-.07.002-.106.005.01.1.02.195.044.29.11.007.22.009.33.009.074 0 .148-.002.221-.006a3.54 3.54 0 0 1-.023-.284c-.155-.01-.31-.014-.466-.014M16.96 5.5c-.07 0-.143.005-.214.014a3.34 3.34 0 0 1-.022.29c.06.007.12.01.18.01.06 0 .12-.003.178-.01.003-.095.006-.19.009-.285-.044-.015-.088-.019-.131-.019m-4.677 10.065c-.198 0-.394.014-.59.03-.017.03-.034.061-.05.09l.06-.01c.185-.022.37-.033.554-.033.017 0 .033 0 .05.001a2.37 2.37 0 0 0-.024-.078m2.097-.033c-.147 0-.294.01-.44.028.05.03.102.057.153.086.14-.021.282-.032.424-.032h.019a2.04 2.04 0 0 0-.156-.082M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m-.072 3.646a19.274 19.274 0 0 1 3.05.24c.38.102.727.241 1.025.435.373.24.635.552.723.936.08.35.029.74-.139 1.072-.216.42-.588.725-1.003.958a6.19 6.19 0 0 1-1.43.463 8.37 8.37 0 0 1-1.609.11c-.443 0-.888-.027-1.33-.068a6.56 6.56 0 0 1-1.23-.268 3.668 3.668 0 0 1-.956-.456c-.267-.193-.47-.42-.57-.69-.104-.28-.084-.593.048-.862.148-.302.404-.556.715-.753a4.2 4.2 0 0 1 1.024-.446 8.065 8.065 0 0 1 1.682-.271c.001 0 0 0 0 0m5.516 2.61c.24.037.454.132.597.284.119.128.179.296.168.468-.013.205-.12.39-.277.527a1.235 1.235 0 0 1-.666.251c-.038.003-.076.004-.114.004-.296 0-.58-.091-.793-.27a.807.807 0 0 1-.274-.572c-.004-.157.044-.313.136-.444.132-.187.35-.31.597-.35a1.55 1.55 0 0 1 .626.102m-11.7-.11c.227 0 .446.057.617.175.172.117.278.289.296.482.02.217-.068.43-.232.583a1.113 1.113 0 0 1-.686.224c-.027 0-.054-.001-.082-.003a1.082 1.082 0 0 1-.73-.316.841.841 0 0 1-.21-.586c.013-.2.114-.385.277-.516.178-.14.403-.21.64-.21a1.553 1.553 0 0 1 .11.003v.164m3.228 4.765c.186 0 .363.017.527.05.418.084.718.27.854.525.09.169.106.367.047.556-.076.244-.266.46-.524.628-.434.284-1.032.428-1.657.407a3.35 3.35 0 0 1-.815-.11c-.423-.116-.717-.322-.838-.582-.075-.162-.076-.346-.004-.51.095-.218.303-.41.588-.554.334-.169.738-.26 1.156-.294a3.71 3.71 0 0 1 .666-.116m6.624-.36a1.9 1.9 0 0 1 1.246.44c.3.267.467.625.467 1.01 0 .298-.097.583-.275.822-.218.294-.54.508-.905.614a2.63 2.63 0 0 1-.714.09c-.358 0-.7-.07-.993-.21-.404-.194-.672-.498-.757-.857a1.08 1.08 0 0 1 .05-.622c.14-.378.47-.697.916-.9a2.64 2.64 0 0 1 .965-.187m-8.697 3.578c.247 0 .492.022.735.065.517.092.981.3 1.33.596.338.286.53.637.543 1.005.013.352-.156.692-.474.97-.33.284-.787.464-1.302.518a3.765 3.765 0 0 1-.407.022c-.494 0-.979-.1-1.369-.29-.416-.2-.694-.494-.784-.842a1.113 1.113 0 0 1 .01-.529c.107-.403.432-.754.897-1.006.427-.235.937-.36 1.459-.396a4.33 4.33 0 0 1 .362-.013m6.71-.048c.48 0 .922.114 1.245.33.284.188.453.45.478.735.029.326-.124.648-.416.907-.302.266-.73.44-1.208.49a2.98 2.98 0 0 1-.3.015c-.44 0-.862-.1-1.183-.29-.306-.18-.486-.43-.51-.703-.028-.32.126-.636.414-.888.312-.272.762-.45 1.265-.509a3.22 3.22 0 0 1 .215-.087m-3.355 3.186c.403 0 .8.046 1.178.137.499.12.937.33 1.261.607.308.262.487.576.512.898.029.37-.158.725-.516 1.012-.363.289-.878.49-1.464.566a5.036 5.036 0 0 1-.644.04c-.515 0-1.022-.085-1.459-.247-.518-.194-.875-.486-.996-.826a.987.987 0 0 1-.02-.505c.085-.392.388-.752.845-1.034.44-.272.998-.44 1.614-.509.229-.025.46-.035.69-.139"/></svg>
+              </div>
+              <span class="tc-name">MySQL</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">SQL</div>
+              <span class="tc-name">SQLite</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-text">BD</div>
+              <span class="tc-name">BD Relacionales</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-group">
+          <div class="sg-title">DevOps &amp; Integraciones</div>
+          <div class="tech-cards">
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M13.983 11.078h2.119a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.119a.185.185 0 0 0-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 0 0 .186-.186V3.574a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 0 0 .186-.186V6.29a.186.186 0 0 0-.186-.185h-2.118a.185.185 0 0 0-.185.185v1.887c0 .102.082.186.185.186m-2.93 0h2.12a.186.186 0 0 0 .184-.186V6.29a.185.185 0 0 0-.185-.185H8.1a.185.185 0 0 0-.185.185v1.887c0 .102.083.186.185.186m-2.964 0h2.119a.186.186 0 0 0 .185-.186V6.29a.185.185 0 0 0-.185-.185H5.136a.186.186 0 0 0-.186.185v1.887c0 .102.084.186.186.186m5.893 2.715h2.118a.186.186 0 0 0 .186-.185V9.006a.186.186 0 0 0-.186-.186h-2.118a.185.185 0 0 0-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 0 0 .185-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.186.186 0 0 0-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 0 0 .184-.185V9.006a.185.185 0 0 0-.184-.186h-2.12a.185.185 0 0 0-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 0 0-.75.748 11.376 11.376 0 0 0 .692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 0 0 3.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></svg>
+              </div>
+              <span class="tc-name">Docker</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </div>
+              <span class="tc-name">Git / GitHub</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon tc-icon-mp">MP</div>
+              <span class="tc-name">Mercado Pago</span>
+            </div>
+            <div class="tech-card">
+              <div class="tc-icon">
+                <svg viewBox="0 0 24 24"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.910 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              </div>
+              <span class="tc-name">Gmail API</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="section">
+    <div class="container">
+      <p class="eyebrow">03 — proyectos</p>
+      <h2 class="section-title">Lo que <em>construí</em></h2>
+      <div class="filter-row">
+        <button class="fbtn active" data-f="all">todos</button>
+        <button class="fbtn" data-f="fullstack">full stack</button>
+        <button class="fbtn" data-f="backend">backend</button>
+        <button class="fbtn" data-f="personal">personal</button>
+        <button class="fbtn" data-f="utn">UTN</button>
+      </div>
+      <div class="projects-grid" id="pgrid">
+
+        <a href="https://github.com/morronejoaquin/Impresiones-Proyecto-Frontend" target="_blank" class="pcard" data-cat="fullstack utn">
+          <div class="pcard-top">
+            <div class="pcard-tags"><span class="ptag ptag-a">Full Stack</span><span class="ptag">UTN</span></div>
+            <span class="pcard-ext">↗</span>
+          </div>
+          <h3 class="pcard-title">Impresiones — Frontend</h3>
+          <p class="pcard-tech">Angular · TypeScript</p>
+          <p class="pcard-desc">Interfaz construida con Angular. Consumo de API REST, rutas, formularios reactivos y comunicación con servicios Spring Boot.</p>
+          <div class="pcard-stack"><span class="ps">Angular</span><span class="ps">TypeScript</span><span class="ps">HTML/CSS</span></div>
+        </a>
+
+        <a href="https://github.com/morronejoaquin/Impresiones-Proyecto-Backend" target="_blank" class="pcard" data-cat="fullstack backend utn">
+          <div class="pcard-top">
+            <div class="pcard-tags"><span class="ptag ptag-a">Full Stack</span><span class="ptag">Backend</span><span class="ptag">UTN</span></div>
+            <span class="pcard-ext">↗</span>
+          </div>
+          <h3 class="pcard-title">Impresiones — Backend</h3>
+          <p class="pcard-tech">Spring Boot · Java · MySQL</p>
+          <p class="pcard-desc">API REST con Spring Boot. Arquitectura en capas, JPA + Hibernate, MySQL y endpoints documentados.</p>
+          <div class="pcard-stack"><span class="ps">Spring Boot</span><span class="ps">Hibernate</span><span class="ps">MySQL</span></div>
+        </a>
+
+        <a href="https://github.com/morronejoaquin/Instagram-Analytics" target="_blank" class="pcard" data-cat="personal">
+          <div class="pcard-top">
+            <div class="pcard-tags"><span class="ptag ptag-b">Personal</span></div>
+            <span class="pcard-ext">↗</span>
+          </div>
+          <h3 class="pcard-title">Instagram Analytics</h3>
+          <p class="pcard-tech">JavaScript · Data Analysis</p>
+          <p class="pcard-desc">Herramienta para procesar y visualizar métricas de Instagram. Análisis de datos y estadísticas de engagement.</p>
+          <div class="pcard-stack"><span class="ps">JavaScript</span><span class="ps">Analytics</span></div>
+        </a>
+
+        <div class="pcard pcard-soon" data-cat="personal">
+          <div class="pcard-top">
+            <div class="pcard-tags"><span class="ptag ptag-c">En desarrollo</span><span class="ptag">Personal</span></div>
+          </div>
+          <h3 class="pcard-title">Proyecto Videojuego</h3>
+          <p class="pcard-tech">TBD</p>
+          <p class="pcard-desc">Proyecto personal relacionado con videojuegos. Aplicando conocimientos de programación en un área de pasión.</p>
+          <div class="pcard-stack"><span class="ps">TBD</span></div>
+        </div>
+
+        <div class="pcard pcard-soon" data-cat="backend">
+          <div class="pcard-top">
+            <div class="pcard-tags"><span class="ptag ptag-c">En desarrollo</span><span class="ptag">Integración</span></div>
+          </div>
+          <h3 class="pcard-title">E-commerce + Pagos</h3>
+          <p class="pcard-tech">Spring Boot · Mercado Pago · Docker</p>
+          <p class="pcard-desc">Sistema de comercio electrónico con Mercado Pago, notificaciones por Gmail API, contenedores Docker.</p>
+          <div class="pcard-stack"><span class="ps">Spring Boot</span><span class="ps">Mercado Pago</span><span class="ps">Docker</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section section-dark">
+    <div class="container">
+      <p class="eyebrow">04 — servicios freelance</p>
+      <h2 class="section-title">¿En qué puedo <em>ayudarte?</em></h2>
+      <p class="section-sub">Desarrollo web profesional para negocios, locales y emprendimientos de Mar del Plata y toda Argentina. Desde una landing hasta un sistema completo con pagos y notificaciones.</p>
+      <div class="services-grid">
+        <div class="scard">
+          <div class="scard-num">01</div>
+          <h3 class="scard-title">Sitio web para tu negocio</h3>
+          <p class="scard-desc">Landing page o sitio institucional para locales, emprendimientos o servicios. Diseño profesional, responsivo y rápido.</p>
+          <ul class="scard-list">
+            <li>Diseño mobile-first</li>
+            <li>Formulario de contacto</li>
+            <li>Integración redes sociales</li>
+            <li>SEO básico</li>
+          </ul>
+        </div>
+        <div class="scard scard-featured">
+          <div class="scard-badge">más solicitado</div>
+          <div class="scard-num">02</div>
+          <h3 class="scard-title">Sistema web completo</h3>
+          <p class="scard-desc">Aplicación a medida con backend Spring Boot, Angular, base de datos MySQL y las integraciones que necesites.</p>
+          <ul class="scard-list">
+            <li>Spring Boot + Angular</li>
+            <li>Base de datos MySQL</li>
+            <li>Panel de administración</li>
+            <li>API REST documentada</li>
+            <li>Deploy con Docker</li>
+          </ul>
+        </div>
+        <div class="scard">
+          <div class="scard-num">03</div>
+          <h3 class="scard-title">Integraciones de servicios</h3>
+          <p class="scard-desc">Integro tu app con servicios externos para automatizar y potenciar tu negocio desde el día uno.</p>
+          <ul class="scard-list">
+            <li>Mercado Pago (cobros online)</li>
+            <li>Gmail API (notificaciones)</li>
+            <li>APIs de terceros</li>
+            <li>Automatizaciones</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <p class="eyebrow">05 — contacto</p>
+      <h2 class="section-title">Hablemos de tu <em>proyecto</em></h2>
+      <p class="section-sub">Completá el formulario y te respondo en menos de 24 horas.</p>
+      <div class="contact-layout">
+
+        <form class="cform" id="cform" novalidate>
+          <div class="form-row-2">
+            <div class="fg">
+              <label class="flabel" for="c-name">nombre</label>
+              <input type="text" id="c-name" class="finput" placeholder="Tu nombre" autocomplete="name" required/>
+              <span class="ferr" id="ferr-name"></span>
+            </div>
+            <div class="fg">
+              <label class="flabel" for="c-email">email</label>
+              <input type="email" id="c-email" class="finput" placeholder="tu@email.com" autocomplete="email" required/>
+              <span class="ferr" id="ferr-email"></span>
+            </div>
+          </div>
+          <div class="fg">
+            <label class="flabel" for="c-subject">tipo de proyecto</label>
+            <select id="c-subject" class="finput fselect">
+              <option value="" disabled selected>¿De qué se trata?</option>
+              <option>Sitio web para mi negocio</option>
+              <option>Sistema web completo</option>
+              <option>Integración de servicios (Mercado Pago, Gmail...)</option>
+              <option>Proyecto de videojuego</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="flabel" for="c-msg">mensaje</label>
+            <textarea id="c-msg" class="finput ftextarea" placeholder="Contame en qué consiste tu proyecto y qué necesitás..." required></textarea>
+            <span class="ferr" id="ferr-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="csubmit">
+            <span id="cbt">Enviar mensaje</span>
+            <span id="cbl" style="display:none">enviando...</span>
+          </button>
+          <div class="form-ok" id="form-ok">
+            <span>✓</span>
+            <div><strong>¡Mensaje enviado!</strong><br><span>Te respondo en menos de 24 horas.</span></div>
+          </div>
+        </form>
+
+        <div class="contact-side">
+          <div class="channels">
+            <a href="mailto:morronejoaquinargentina@gmail.com" class="ch">
+              <span class="ch-ico">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.910 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              </span>
+              <div class="ch-info">
+                <span class="ch-lbl">email</span>
+                <span class="ch-val">morronejoaquinargentina@gmail.com</span>
+              </div>
+              <span class="ch-arr">→</span>
+            </a>
+            <a href="https://github.com/morronejoaquin" target="_blank" class="ch">
+              <span class="ch-ico">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </span>
+              <div class="ch-info"><span class="ch-lbl">github</span><span class="ch-val">morronejoaquin</span></div>
+              <span class="ch-arr">→</span>
+            </a>
+            <a href="https://www.linkedin.com/in/joaquin-ulises-morrone/" target="_blank" class="ch">
+              <span class="ch-ico">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+              <div class="ch-info"><span class="ch-lbl">linkedin</span><span class="ch-val">Joaquin Ulises Morrone</span></div>
+              <span class="ch-arr">→</span>
+            </a>
+            <a href="https://www.instagram.com/joaquinmorrone_/" target="_blank" class="ch">
+              <span class="ch-ico">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              </span>
+              <div class="ch-info"><span class="ch-lbl">instagram</span><span class="ch-val">@joaquinmorrone_</span></div>
+              <span class="ch-arr">→</span>
+            </a>
+          </div>
+          <div class="avail-box">
+            <div class="avail-pulse"></div>
+            <div>
+              <strong>Disponible ahora</strong>
+              <span class="avail-sub">Tiempo completo · Mar del Plata 🌊</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">[JM]</span>
+      <span class="footer-copy">Joaquín Morrone · Mar del Plata · 2026</span>
+      <a href="#inicio" class="footer-up">↑ arriba</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
